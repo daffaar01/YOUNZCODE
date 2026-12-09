@@ -1,10 +1,4 @@
 timestamp,os,workers,adapter,totalMs,ratio
-2026-10-07T08:16:42Z,ubuntu-latest,3,dart,43,0.00
-2026-10-07T08:16:42Z,ubuntu-latest,3,python,952,0.03
-2026-10-07T08:16:42Z,ubuntu-latest,3,pwa-node,189,0.01
-2026-10-07T08:18:14Z,windows-latest,3,dart,134,0.00
-2026-10-07T08:18:14Z,windows-latest,3,python,1278,0.04
-2026-10-07T08:18:14Z,windows-latest,3,pwa-node,526,0.02
 2026-10-08T08:32:51Z,ubuntu-latest,3,dart,40,0.00
 2026-10-08T08:32:51Z,ubuntu-latest,3,python,1234,0.04
 2026-10-08T08:32:51Z,ubuntu-latest,3,pwa-node,212,0.01
@@ -365,3 +359,9 @@ timestamp,os,workers,adapter,totalMs,ratio
 2026-12-08T12:57:03Z,windows-latest,3,dart,109,0.00
 2026-12-08T12:57:03Z,windows-latest,3,python,709,0.02
 2026-12-08T12:57:03Z,windows-latest,3,pwa-node,311,0.01
+2026-12-09T14:25:14Z,ubuntu-latest,3,dart,43,0.00
+2026-12-09T14:25:14Z,ubuntu-latest,3,python,1090,0.04
+2026-12-09T14:25:14Z,ubuntu-latest,3,pwa-node,205,0.01
+2026-12-09T14:27:24Z,windows-latest,3,dart,150,0.01
+2026-12-09T14:27:24Z,windows-latest,3,python,1239,0.04
+2026-12-09T14:27:24Z,windows-latest,3,pwa-node,505,0.02
